@@ -109,35 +109,6 @@ p { max-width: 62ch; }
   color: var(--muted);
 }
 
-/* ---- In-progress banner ------------------------------------- */
-.site-banner {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55em;
-  font-family: var(--font-mono);
-  /* scales with viewport width so the whole line of copy stays on ONE line,
-     down to small phones */
-  font-size: clamp(0.5rem, 2.7vw, 0.72rem);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--bg);
-  background: linear-gradient(90deg, var(--signal), var(--signal-2), var(--signal-3));
-  padding: 0.55em 1rem;
-  white-space: nowrap;
-}
-.site-banner__dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--bg);
-  animation: banner-pulse 1.6s ease-in-out infinite;
-}
-@keyframes banner-pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.35; transform: scale(0.8); }
-}
-
 /* ---- Layout helpers ----------------------------------------- */
 .wrap {
   width: 100%;
